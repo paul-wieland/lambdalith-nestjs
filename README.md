@@ -12,10 +12,10 @@
 - 🔄 Provides a **smooth migration path** to containers or other compute environments later on
 - 🚀 **Deploy in minutes**, not hours, days, or weeks
 
-
-### ⚠️ Limitations
+sadfasdf
+### ⚠️ Limitationssdf 
 - 🧊 Cold starts can take 2–3 seconds, especially in Dockerized Lambdas
-- 🧠 Increased complexity from bundling a full NestJS app into a single Lambda (Lambdalith)
+- 🧠 Increased  sdf from bundling a full NestJS app into a single Lambda (Lambdalith)
 - 🧪 Local testing requires a different entry file (See `main.local.ts`, NestJS init without `codegenie`)
 
 ## 🏗 Architecture
